@@ -1,0 +1,36 @@
+# Configuración con credenciales reales (¡NUNCA subir!)
+app/config/app.php
+
+# Variables de entorno
+.env
+.env.local
+.env.production
+
+# Dependencias PHP (si usas Composer en el futuro)
+vendor/
+
+# Logs
+*.log
+logs/
+
+# Archivos temporales
+*.tmp
+*.cache
+/tmp/
+
+# IDE files
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# PHP errores
+error_log
+
+# Node (si usas npm para assets)
+node_modules/
