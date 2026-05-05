@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Fondo oscuro y moderno, similar a las tarjetas del dashboard -->
+  <rect x="0" y="0" width="100" height="100" rx="15" fill="#1A1B21"/>
+  
+  <!-- Gráfica de barras que representa los datos contables -->
+  <!-- Barra 1: Ingresos (Verde - Alta) -->
+  <rect x="20" y="25" width="10" height="50" rx="5" fill="#0AC171"/>
+  
+  <!-- Barra 2: Gastos (Roja - Media) -->
+  <rect x="40" y="45" width="10" height="30" rx="5" fill="#E03C31"/>
+  
+  <!-- Barra 3: Balance (Azul - Alta-Media) -->
+  <rect x="60" y="30" width="10" height="45" rx="5" fill="#1982E9"/>
+  
+  <!-- Barra 4: Préstamos (Naranja - Media) -->
+  <rect x="80" y="50" width="10" height="25" rx="5" fill="#F48C26"/>
+  
+  <!-- Línea de base o eje contable -->
+  <line x1="15" y1="75" x2="90" y2="75" stroke="#4B4E5D" stroke-width="3" stroke-linecap="round"/>
+</svg>
